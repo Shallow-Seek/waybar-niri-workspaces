@@ -1,0 +1,50 @@
+/* Example style for waybar-niri-workspaces. Copy into your Waybar style.css. */
+
+#workspaces button {
+  min-height: 10px;
+  min-width: 10px;
+  padding: 0 4px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+}
+
+#workspaces button:hover {
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: none;
+}
+
+#workspaces button.urgent {
+  background: #e0af68;
+}
+
+/* One underline per workspace, spanning its icons */
+#workspaces button > box {
+  box-shadow: inset 0 -2px #8a93a0;
+}
+
+#workspaces button.focused > box {
+  box-shadow: inset 0 -2px #50fa7b;
+}
+
+/* An empty workspace has no icon, so give its underline a width */
+#workspaces button.focused.empty > box {
+  min-width: 18px;
+}
+
+/* Window count on apps with several windows */
+#workspaces .count {
+  background-color: #f7768e;
+  color: #15161e;
+  font-size: 9px;
+  font-weight: bold;
+  border-radius: 6px;
+  padding: 0 3px;
+}
+
+/* Line between workspaces on different monitors (all-outputs only) */
+#workspaces .monitor-separator {
+  min-width: 1px;
+  margin: 4px 0;
+  background-color: #708090;
+}
