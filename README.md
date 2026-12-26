@@ -14,6 +14,21 @@ workspace.
 Click an icon to focus the app, and click again to move on to its next window.
 Click elsewhere on a workspace to switch to it.
 
+## Compared with the built-in widget
+
+Waybar's own `niri/workspaces` can also show app icons, with its
+`workspace-taskbar` option. The differences:
+
+| | Built-in `niri/workspaces` | This module |
+|---|---|---|
+| Same app opened several times | One icon per window | One icon with a count |
+| Clicking an icon | Focuses that window | Focuses the app, then cycles through its windows |
+| Between monitors | Nothing | A separator |
+| Empty workspaces | Shown, or all hidden | Hidden, except the one you are on |
+
+The built-in widget has more options, such as sorting, workspace names and
+custom labels.
+
 ## Install
 
 Needs a C compiler, `make`, `pkg-config`, GTK 3 and json-glib. On Arch:

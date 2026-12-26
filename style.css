@@ -44,7 +44,13 @@
 
 /* Line between workspaces on different monitors (all-outputs only) */
 #workspaces .monitor-separator {
-  min-width: 1px;
-  margin: 4px 0;
-  background-color: #708090;
+  /* A vertical bar with a base that joins the underlines on both sides. The
+     negative margin reaches across the 4px padding of the workspaces. */
+  min-width: 10px;
+  margin: 0 -4px;
+  background-color: transparent;
+  background-image: linear-gradient(#8a93a0, #8a93a0), linear-gradient(#8a93a0, #8a93a0);
+  background-size: 2px 100%, 100% 2px;
+  background-position: center, bottom;
+  background-repeat: no-repeat;
 }
